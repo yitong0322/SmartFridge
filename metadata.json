@@ -1,0 +1,5 @@
+{
+  "name": "AIoT Smart Fridge Dashboard",
+  "description": "Real-time dashboard for monitoring smart fridge inventory and detection events using Supabase.",
+  "requestFramePermissions": []
+}
